@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Final Results | Persepolis Game</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="game-info-page game-ending">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="../Persepolis_Homepage.html">Home</a>
+    <span aria-hidden="true">&rsaquo;</span>
+    <span aria-current="page">Final results</span>
+  </nav>
+  <main>
+    <header>
+      <p class="manual-kicker">GAME COMPLETE</p>
+      <h1>Final Results</h1>
+      <p class="ending-summary" id="ending-summary"></p>
+    </header>
+    <p id="ending-error" class="ending-error" role="alert" hidden></p>
+    <section class="ending-progress-section" aria-labelledby="ending-progress-title">
+      <h2 id="ending-progress-title">Game Progress</h2>
+      <p id="ending-progress-detail"></p>
+      <div id="ending-progress-bar" class="ending-progress-track" role="progressbar"
+        aria-label="Overall game progress" aria-valuemin="0" aria-valuemax="100"
+        aria-valuenow="0">
+        <span class="ending-progress-fill"></span>
+      </div>
+    </section>
+    <table class="ending-score-table">
+      <caption>Final game statistics</caption>
+      <tbody>
+        <tr><th scope="row">Final score</th><td id="ending-score">0</td></tr>
+        <tr><th scope="row">Total questions</th><td id="ending-total-questions">0</td></tr>
+        <tr><th scope="row">Correct</th><td id="ending-correct">0</td></tr>
+        <tr><th scope="row">Incorrect</th><td id="ending-incorrect">0</td></tr>
+        <tr><th scope="row">Accuracy</th><td id="ending-accuracy">0%</td></tr>
+      </tbody>
+    </table>
+    <figure class="ending-chart-section" aria-labelledby="ending-chart-title">
+      <figcaption id="ending-chart-title">Question results</figcaption>
+      <div id="ending-chart" class="ending-chart" role="img"></div>
+    </figure>
+    <section class="ending-replay">
+      <h2>Players can start a new game here.</h2>
+      <a href="../Persepolis_Homepage.html" data-start-game>Play Again</a>
+    </section>
+  </main>
+  <script src="game.js" defer></script>
+  <script src="game-ending.js" defer></script>
+</body>
+</html>
