@@ -588,6 +588,17 @@ body.has-game-progress-meter.theme-recap-page {
   line-height: 1.65;
 }
 
+.bibliography-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bibliography-card li {
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+
 .bibliography-card li + li {
   margin-top: 16px;
 }
